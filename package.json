@@ -1,0 +1,13 @@
+{
+  "name": "wumpus-logic-agent",
+  "version": "1.0.0",
+  "description": "Dynamic Wumpus World Logic Agent using Propositional Logic & Resolution Refutation",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
